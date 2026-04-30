@@ -1,0 +1,6 @@
+{
+  "name": "Yaqeen — يـقـيـن",
+  "description": "تطبيق إسلامي متكامل يضم القرآن الكريم، مواقيت الصلاة، الأذكار، ومساعد ذكاء اصطناعي ديني متطور.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["Quran Reader", "Prayer Times", "Qibla Finder", "Yaqeen AI"]
+}
